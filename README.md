@@ -24,9 +24,9 @@ Ensure there are no syntax or mapping errors.
 5. Implement the Design
 After successful synthesis, click on Run Implementation.
 Verify timing and pin placement in the implementation summary.
-6. Generate Bitstream
+6. Generate Bitstream 
 Click Generate Bitstream to create the programming file.
-Wait for the process to complete.
+Wait for the process to complete. 
 7. Program the FPGA
 Connect the Boolean Board to your PC.
 Open Hardware Manager, click Open Target → Auto Connect, and program the device with the generated bitstream.
